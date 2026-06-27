@@ -1,0 +1,15 @@
+*.pptx
+*.ppt
+*.csv
+
+.vscode/
+__pycache__/
+
+discriminator/__pycache__/
+discriminator/data/*
+!discriminator/data/.giekeep
+discriminator/train_result/*
+!discriminator/train_result/.gitkeep
+
+model/*
+!model/.gitkeep
