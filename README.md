@@ -50,8 +50,8 @@
 ### 1. 克隆项目
 
 ```bash
-git clone <repository-url>
-cd <project-directory>
+git clone https://github.com/Leona0d00/news-suspicion-detector.git
+cd news-suspicion-detector
 ```
 
 ### 2. 创建虚拟环境（推荐）
